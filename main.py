@@ -1,3 +1,6 @@
+from add_subtract import add, subtract
+from multiply_divide import multiply, divide
+
 def main():
     print("Консольный калькулатор")
     print("Версия: 0.1.0")
@@ -16,6 +19,16 @@ def main():
             print("Выход")
             break
 
+        a = input("Введите первое число: ")
+        b = input("Введите второе число: ")
 
+        if choice == "1":
+            print("результат: ", add(a, b))
+        elif choice == "2":
+            print("результат: ", subtract(a, b))
+        elif choice == "3":
+            print("результат: ", multiply(a, b))
+        elif choice == "4":
+            print("результат: ", divide(a, b))
 if __name__ == "__main__":
     main()
